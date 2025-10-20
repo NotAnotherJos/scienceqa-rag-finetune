@@ -1,5 +1,6 @@
-chroma_db/
 # caches / generated
+
+chroma_db/
 
 dist/
 node_modules/
