@@ -1,0 +1,43 @@
+group_by,accuracy
+language science,0.3877551020408163
+natural science,0.4186046511627907
+social science,0.125
+biology,0.5384615384615384
+capitalization,0.5
+chemistry,0.3333333333333333
+civics,0.0
+earth-science,0.0
+economics,0.25
+figurative-language,0.375
+grammar,0.3333333333333333
+literacy-in-science,0.5
+phonological-awareness,1.0
+physics,0.3333333333333333
+punctuation,0.6666666666666666
+reference-skills,0.2
+science-and-engineering-practices,0.6666666666666666
+units-and-measurement,0.3333333333333333
+us-history,0.0
+verbs,0.0
+vocabulary,0.5
+word-study,0.0
+world-history,0.0
+writing-strategies,0.4444444444444444
+grade1,1.0
+grade10,0.2
+grade11,0.25
+grade12,0.6666666666666666
+grade2,0.5
+grade3,0.2
+grade4,0.375
+grade5,0.36363636363636365
+grade6,0.42857142857142855
+grade7,0.36363636363636365
+grade8,0.36363636363636365
+grade9,0.4444444444444444
+2,0.3924050632911392
+3,0.5
+4,0.18181818181818182
+closed choice,0.391304347826087
+yes or no,0.25
+total,0.38
